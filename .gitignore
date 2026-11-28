@@ -1,0 +1,4 @@
+.gitignore
+fixed-nas-config.json
+__pycache__/
+*.pyc

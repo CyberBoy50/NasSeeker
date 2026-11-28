@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+"""Launcher for NasSeeker — runs nasseeker.py from the project root."""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from nasseeker import main
+
+if __name__ == "__main__":
+    sys.exit(main())
